@@ -1,1 +1,1 @@
-Sidebar??
+This is a sidebar, it serves to be a sidebar. That is all. 
